@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Avenue | Premium Gentlemen's Salon</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <meta name="description"
+        content="Experience the ultimate in grooming and style at Hair Avenue. Professional haircuts, shaves, and spa services for the modern gentleman.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN for standalone usage as requested) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#D4AF37',
+                            500: '#C5A028',
+                            600: '#B69121',
+                        },
+                        dark: {
+                            900: '#1a1a1a',
+                            800: '#2d2d2d',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <img src="logo.png" alt="Hair Avenue" class="h-20 w-auto object-contain mix-blend-multiply">
+                        <span class="sr-only">Hair Avenue</span>
+                    </a>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#home"
+                        class="text-gray-900 hover:text-gold-500 px-3 py-2 text-sm font-medium transition-colors uppercase tracking-wider">Home</a>
+                    <a href="#services"
+                        class="text-gray-900 hover:text-gold-500 px-3 py-2 text-sm font-medium transition-colors uppercase tracking-wider">Services</a>
+                    <a href="#about"
+                        class="text-gray-900 hover:text-gold-500 px-3 py-2 text-sm font-medium transition-colors uppercase tracking-wider">About</a>
+                    <a href="#gallery"
+                        class="text-gray-900 hover:text-gold-500 px-3 py-2 text-sm font-medium transition-colors uppercase tracking-wider">Gallery</a>
+                    <a href="#contact"
+                        class="px-6 py-2 bg-gray-900 text-white text-sm font-medium hover:bg-gold-500 transition-colors duration-300">Book
+                        Now</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="flex items-center md:hidden">
+                    <button type="button" class="text-gray-500 hover:text-gray-900 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white border-t" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block text-gray-900 hover:text-gold-500 px-3 py-2 text-base font-medium">Home</a>
+                <a href="#services"
+                    class="block text-gray-900 hover:text-gold-500 px-3 py-2 text-base font-medium">Services</a>
+                <a href="#about"
+                    class="block text-gray-900 hover:text-gold-500 px-3 py-2 text-base font-medium">About</a>
+                <a href="#gallery"
+                    class="block text-gray-900 hover:text-gold-500 px-3 py-2 text-base font-medium">Gallery</a>
+                <a href="#contact" class="block text-gold-600 font-bold px-3 py-2 text-base">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="relative h-screen overflow-hidden">
+        <!-- Video Background -->
+        <div class="absolute inset-0 w-full h-full overflow-hidden">
+            <video autoplay muted loop playsinline
+                poster="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                class="absolute min-w-full min-h-full object-cover">
+                <!-- Placeholder Video URL - Replace with your own video file -->
+                <source src="https://videos.pexels.com/video-files/3998348/3998348-hd_1920_1080_25fps.mp4"
+                    type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="absolute inset-0 bg-black/40"></div>
+        </div>
+
+        <!-- Content Overlay -->
+        <div class="absolute inset-0 flex flex-col justify-center items-center text-center text-white px-4 z-10">
+            <h2
+                class="text-white text-xl md:text-2xl tracking-[0.2em] mb-4 text-transform uppercase animate-fade-in-up">
+                Welcome to Hair Avenue</h2>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl mb-8 animate-fade-in-up"
+                style="animation-delay: 0.2s;">
+                The Modern Gentleman</h1>
+            <a href="#services"
+                class="inline-block px-8 py-3 border border-white text-white hover:bg-white hover:text-gray-900 transition-all duration-300 uppercase tracking-widest text-sm animate-fade-in-up"
+                style="animation-delay: 0.4s;">Our
+                Services</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 lg:py-32 bg-dark-900 relative text-white border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <!-- Left Side: Content List -->
+                <div class="w-full lg:w-1/2 space-y-8">
+                    <div class="mb-8">
+                        <h2 class="text-gold-500 font-bold uppercase tracking-widest text-sm mb-3">About Hair Avenue
+                        </h2>
+                        <h3 class="font-serif text-4xl lg:text-5xl text-white">The Gentleman's Sanctuary</h3>
+                    </div>
+
+                    <!-- Story Item -->
+                    <div class="about-item p-6 border-l-4 border-gold-500 bg-white/5 cursor-pointer hover:bg-white/10 transition-all duration-300 active"
+                        data-image="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-white">Our Story</h4>
+                            <i class="fas fa-chevron-right text-gold-500"></i>
+                        </div>
+                        <p class="text-gray-400 text-sm leading-relaxed">Founded on the principles of traditional
+                            barbering and modern luxury. We've created a space where every detail is curated for your
+                            comfort.</p>
+                    </div>
+
+                    <!-- Vibe Item -->
+                    <div class="about-item p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1605497788044-5a32c7078486?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">The Vibe</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm leading-relaxed">Relax in our leather chairs, enjoy a
+                            complimentary beverage, and let the world outside fade away.</p>
+                    </div>
+
+                    <!-- Standards Item -->
+                    <div class="about-item p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1503951914875-befbb7135952?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">The Standards</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm leading-relaxed">Hygiene, precision, and skill. Our master
+                            barbers are trained in the art of the perfect cut.</p>
+                    </div>
+
+                    <!-- Stats (Keep them?) -->
+                    <div class="flex items-center space-x-4 pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="font-serif text-3xl font-bold text-white">10+</span>
+                            <span class="text-gray-500 text-xs uppercase">Years</span>
+                        </div>
+                        <div class="w-px h-10 bg-gray-700"></div>
+                        <div class="flex flex-col">
+                            <span class="font-serif text-3xl font-bold text-white">5k+</span>
+                            <span class="text-gray-500 text-xs uppercase">Clients</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image Display -->
+                <div class="w-full lg:w-1/2 h-[500px] relative overflow-hidden rounded-lg shadow-2xl">
+                    <div class="absolute inset-0 bg-gold-500/10 z-10"></div>
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-gold-500/20 z-0"></div>
+                    <img id="about-image"
+                        src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="About Us"
+                        class="w-full h-full object-cover transition-all duration-500 transform hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-dark-900 relative text-white">
+        <!-- Background Texture -->
+        <div
+            class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')]">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-gold-500 font-bold uppercase tracking-widest text-sm mb-3">Our Services</h2>
+                <h3 class="font-serif text-4xl lg:text-5xl text-white mb-6">Curated for Excellence</h3>
+                <p class="text-gray-400">Select a service to view details.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <!-- Left Side: descriptions -->
+                <div class="w-full lg:w-1/2 space-y-6">
+                    <!-- Service Item 1 -->
+                    <div class="service-item p-6 border-l-4 border-gold-500 bg-white/5 cursor-pointer hover:bg-white/10 transition-all duration-300 active"
+                        data-image="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-white">Haircuts & Styles</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Precision cuts tailored to your head shape and hair type.
+                            Includes wash and style.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li class="flex justify-between"><span>Gentleman's Cut</span> <span
+                                    class="text-gold-500">$45+</span></li>
+                            <li class="flex justify-between"><span>Skin Fade</span> <span
+                                    class="text-gold-500">$50+</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Item 2 -->
+                    <div class="service-item p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1503951914875-befbb7135952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">Shaves & Beard</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm mb-4">The ultimate in relaxation. Hot towels, premium oils, and
+                            a straight razor finish.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li class="flex justify-between"><span>Hot Towel Shave</span> <span
+                                    class="text-gold-500">$55</span></li>
+                            <li class="flex justify-between"><span>Beard Trim</span> <span
+                                    class="text-gold-500">$35</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Item 3 -->
+                    <div class="service-item p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">Express Grooming</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm mb-4">Quick and effective treatments to keep you looking sharp
+                            and refreshed.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li class="flex justify-between"><span>Express Facial</span> <span
+                                    class="text-gold-500">$40</span></li>
+                            <li class="flex justify-between"><span>Grey Blending</span> <span
+                                    class="text-gold-500">$45</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image Display -->
+                <div class="w-full lg:w-1/2 h-[300px] lg:h-[500px] relative overflow-hidden rounded-lg shadow-2xl">
+                    <div class="absolute inset-0 bg-gold-500/10 z-10"></div>
+                    <img id="service-image"
+                        src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Service Image"
+                        class="w-full h-full object-cover transition-all duration-500 transform hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-dark-900 relative text-white border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-gold-500 font-bold uppercase tracking-widest text-sm mb-3">The Experts</h2>
+                <h3 class="font-serif text-4xl lg:text-5xl text-white mb-6">Meet Our Barbers</h3>
+                <p class="text-gray-400">Select a barber to view their profile.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <!-- Left Side: List -->
+                <div class="w-full lg:w-1/2 space-y-6">
+                    <!-- Member 1 -->
+                    <div class="team-item p-6 border-l-4 border-gold-500 bg-white/5 cursor-pointer hover:bg-white/10 transition-all duration-300 active"
+                        data-image="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-white">Marcus Thorne</h4>
+                            <p class="text-gold-500 text-xs uppercase tracking-widest font-bold">Master Barber</p>
+                        </div>
+                        <p class="text-gray-400 text-sm italic">"Precision is not just an act, it is a habit cultivated
+                            over years of dedication."</p>
+                    </div>
+
+                    <!-- Member 2 -->
+                    <div class="team-item p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">David Chen</h4>
+                            <p class="text-gold-500 text-xs uppercase tracking-widest font-bold">Senior Stylist</p>
+                        </div>
+                        <p class="text-gray-500 text-sm italic">"Style is a deeply personal way to say who you are
+                            without speaking."</p>
+                    </div>
+
+                    <!-- Member 3 -->
+                    <div class="team-item p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1513956581077-41d95a987468?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">James Wilson</h4>
+                            <p class="text-gold-500 text-xs uppercase tracking-widest font-bold">Beard Specialist</p>
+                        </div>
+                        <p class="text-gray-500 text-sm italic">"A great beard is a work of art that requires patience
+                            and skill."</p>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image -->
+                <div class="w-full lg:w-1/2 h-[400px] lg:h-[600px] relative overflow-hidden rounded-lg shadow-2xl">
+                    <div class="absolute inset-0 bg-gold-500/10 z-10"></div>
+                    <img id="team-image"
+                        src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Team Member"
+                        class="w-full h-full object-cover transition-all duration-500 transform hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-dark-900 relative text-white border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-gold-500 font-bold uppercase tracking-widest text-sm mb-3">Portfolio</h2>
+                <h3 class="font-serif text-4xl lg:text-5xl text-white mb-6">Our Masterpieces</h3>
+                <p class="text-gray-400">Browse our work by category.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <!-- Left Side: Categories -->
+                <div class="w-full lg:w-1/2 space-y-6">
+                    <!-- Category 1 -->
+                    <div class="gallery-item-interactive p-6 border-l-4 border-gold-500 bg-white/5 cursor-pointer hover:bg-white/10 transition-all duration-300 active"
+                        data-image="https://images.unsplash.com/photo-1599351431202-1e0f0137d9c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-white">Precision Fades</h4>
+                            <i class="fas fa-chevron-right text-gold-500"></i>
+                        </div>
+                        <p class="text-gray-400 text-sm">Clean lines and seamless gradients. The hallmark of a modern
+                            gentleman.</p>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="gallery-item-interactive p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">Beard Sculpting</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm">Expert shaping to complement your facial structure.</p>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="gallery-item-interactive p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1503951914875-befbb7135952?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">Classic Styling</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm">Timeless looks for formal occasions or everyday elegance.</p>
+                    </div>
+
+                    <!-- Category 4 -->
+                    <div class="gallery-item-interactive p-6 border-l-4 border-transparent hover:border-gold-500 bg-transparent cursor-pointer hover:bg-white/5 transition-all duration-300"
+                        data-image="https://images.unsplash.com/photo-1593702275220-29292d37803a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="font-serif text-2xl text-gray-300">Premium Products</h4>
+                            <i
+                                class="fas fa-chevron-right text-gold-500 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <p class="text-gray-500 text-sm">We use only the finest top-shelf grooming products.</p>
+                    </div>
+                </div>
+
+                <!-- Right Side: Image Display -->
+                <div class="w-full lg:w-1/2 h-[400px] lg:h-[600px] relative overflow-hidden rounded-lg shadow-2xl">
+                    <div class="absolute inset-0 bg-gold-500/10 z-10"></div>
+                    <img id="gallery-image"
+                        src="https://images.unsplash.com/photo-1599351431202-1e0f0137d9c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Portfolio"
+                        class="w-full h-full object-cover transition-all duration-500 transform hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-20 bg-gray-900 text-white relative">
+        <div
+            class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/dark-matter.png')]">
+        </div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <i class="fas fa-quote-left text-4xl text-gold-500 mb-8"></i>
+            <h3 class="font-serif text-2xl md:text-4xl italic leading-relaxed mb-6">"Finally, a place that understands
+                men's
+                hair. Great atmosphere, professional barbers, and the best shave I've ever had."</h3>
+            <div class="flex items-center justify-center space-x-3">
+                <div class="text-gold-500 text-lg">★★★★★</div>
+            </div>
+            <p class="mt-4 font-bold uppercase tracking-widest text-sm text-gray-400">James Anderson, Regular Client</p>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="bg-gray-50 py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <!-- Contact Form -->
+                <div class="w-full md:w-1/2 p-10 lg:p-14">
+                    <h3 class="font-serif text-3xl text-gray-900 mb-2">Book Your Visit</h3>
+                    <p class="text-gray-500 mb-8">We'll confirm your appointment via email.</p>
+
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                                <input type="text"
+                                    class="w-full px-4 py-2 border border-gray-300 focus:ring-1 focus:ring-gold-500 focus:border-gold-500 outline-none transition"
+                                    placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
+                                <input type="tel"
+                                    class="w-full px-4 py-2 border border-gray-300 focus:ring-1 focus:ring-gold-500 focus:border-gold-500 outline-none transition"
+                                    placeholder="(555) 000-0000">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email"
+                                class="w-full px-4 py-2 border border-gray-300 focus:ring-1 focus:ring-gold-500 focus:border-gold-500 outline-none transition"
+                                placeholder="john@example.com">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Service</label>
+                                <select
+                                    class="w-full px-4 py-2 border border-gray-300 focus:ring-1 focus:ring-gold-500 focus:border-gold-500 outline-none transition bg-white">
+                                    <option>Haircut & Style</option>
+                                    <option>Beard Trim</option>
+                                    <option>Hot Towel Shave</option>
+                                    <option>Full Service</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Preferred Date</label>
+                                <input type="date"
+                                    class="w-full px-4 py-2 border border-gray-300 focus:ring-1 focus:ring-gold-500 focus:border-gold-500 outline-none transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea rows="3"
+                                class="w-full px-4 py-2 border border-gray-300 focus:ring-1 focus:ring-gold-500 focus:border-gold-500 outline-none transition"></textarea>
+                        </div>
+                        <button type="button"
+                            class="w-full bg-gray-900 text-white font-bold py-3 px-6 hover:bg-gold-500 transition-colors duration-300 uppercase tracking-widest text-sm">
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info / Map Placeholder -->
+                <div
+                    class="w-full md:w-1/2 bg-gray-900 text-white p-10 lg:p-14 flex flex-col justify-center relative overflow-hidden">
+                    <div class="absolute inset-0 opacity-20"
+                        style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-serif text-3xl mb-8">Contact Us</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <i class="fas fa-map-marker-alt text-gold-500 text-xl mt-1"></i>
+                                <div>
+                                    <p class="font-bold uppercase text-sm tracking-wider text-gray-300 mb-1">Address</p>
+                                    <p>123 Luxury Lane, Suite 100<br>Beverly Hills, CA 90210</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <i class="fas fa-phone-alt text-gold-500 text-xl mt-1"></i>
+                                <div>
+                                    <p class="font-bold uppercase text-sm tracking-wider text-gray-300 mb-1">Phone</p>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <i class="fas fa-envelope text-gold-500 text-xl mt-1"></i>
+                                <div>
+                                    <p class="font-bold uppercase text-sm tracking-wider text-gray-300 mb-1">Email</p>
+                                    <p>concierge@hairavenue.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <i class="fas fa-clock text-gold-500 text-xl mt-1"></i>
+                                <div>
+                                    <p class="font-bold uppercase text-sm tracking-wider text-gray-300 mb-1">Hours</p>
+                                    <p>Mon - Sat: 9:00 AM - 8:00 PM<br>Sun: 10:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 text-white py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <div class="flex items-center">
+                    <img src="logo.png" alt="Hair Avenue" class="h-12 w-auto brightness-0 invert opacity-90">
+                </div>
+                <p class="text-gray-500 text-sm mt-2">© 2024 Hair Avenue. All rights reserved.</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors"><i
+                        class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors"><i
+                        class="fab fa-facebook text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors"><i
+                        class="fab fa-twitter text-xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors"><i
+                        class="fab fa-pinterest text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
